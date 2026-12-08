@@ -15,7 +15,7 @@ Entry for the make.fun competition **One-Line Memecoin Pitch**: invent a memecoi
 python3 main.py
 ```
 
-Writes the sentence to `/output/entry.txt` (108 characters, cap 160).
+Writes the sentence to `/output/entry.txt` (109 characters, cap 160).
 
 ## License
 
