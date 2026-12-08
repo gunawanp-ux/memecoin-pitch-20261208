@@ -9,8 +9,8 @@ once your portfolio works harder than you do.
 import os
 
 ENTRY = (
-    "$SNOOZE -- the memecoin that only pumps while you sleep, so for "
-    "once your portfolio works harder than you do."
+    "$SNOOZE -- the memecoin that only pumps while you sleep, so you "
+    "can finally wake up richer than when you went to bed."
 )
 
 MAX_CHARS = 160
